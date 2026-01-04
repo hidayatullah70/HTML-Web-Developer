@@ -1,0 +1,48 @@
+*{
+    font-family: Tahoma;
+}
+
+span{
+    background-color: rgb(255, 200, 0, 0.5);
+    width: 100px;
+    height: 100px;
+    text-align: center;
+    border: 1px solid;
+}
+
+/* inline */
+
+span.inline{
+    display: inline; /*dia akan selalu menempel dgn komponen yg ada sebelumnya*/
+}
+
+/* block */
+
+span.block{
+    display: block; /*widht & height akan mengikuti ukurannya, pada inline tidak*/
+}
+
+/* inline-block */
+
+span.inline-block{
+    display: inline-block;
+}
+
+/* flex */
+
+.flex-container{
+    background-color: aqua;
+    display: flex;
+    flex-wrap: wrap; /*flex nya akan mengikuti ukuran layarnya*/
+    height: 200px;
+    padding: 10px;
+    justify-content: center; /*inilah kegunaan display flex ini,  */
+}
+
+.flex-item{
+    background-color: rgb(177, 166, 9);
+    display: flex;
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+}

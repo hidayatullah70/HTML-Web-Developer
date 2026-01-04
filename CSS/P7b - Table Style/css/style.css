@@ -1,0 +1,28 @@
+body{
+    font-family: Verdana;
+    color: #223311;
+}
+
+table{
+    width: 600px;
+    /* border-spacing: 10px;  */
+    border-collapse: collapse; /*antar border menempel, ini tambahan materi*/
+}
+
+th,td{
+    padding: 7px 10px 10px 10px; /*padding atas, kanan, bawah, kiri antar border*/
+}
+th{
+    border-top: 1px solid darkorange;
+    border-bottom: 3px solid black;
+    text-align: left; /*posisi text dikiri semua*/
+    font-size: 80%; /*huruf 80% dr ukuran semula*/
+}
+
+tr.genap{
+    background-color: #f1c5c5;
+}
+
+tr:hover{
+    background-color: darkolivegreen;
+}

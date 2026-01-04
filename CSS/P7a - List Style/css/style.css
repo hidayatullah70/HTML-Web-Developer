@@ -1,0 +1,38 @@
+*{
+    font-family: Arial;
+}
+
+h1{
+    font-size: 25px;
+    color: crimson;
+}
+
+ol{
+    list-style-type: lower-roman; /*membuat list jadi huruf kecil romawi*/
+    list-style-type: upper-roman; /*membuat list jadi huruf besar romawi*/
+    list-style-type: upper-latin; /*membuat list jadi huruf besar latin*/
+    list-style-type: lower-latin; /*membuat list jadi huruf kecil latin*/
+    list-style-type: lower-alpha; /*membuat list jadi huruf kecil alpha/latin*/
+    list-style-type: upper-alpha; /*membuat list jadi huruf besar alpha/latin*/
+    list-style-type: decimal; /*membuat list jadi kembali ke awal*/
+}
+
+ul{
+    width: 400px; /*lebar list (ul)*/
+}
+
+ul li{
+    margin: 10px; /*margin antar list (ul)*/
+    /* list posisi */
+    list-style-position: inside; /*posisi list ke dalam, normalnya outside*/
+    list-style-position: outside;
+}
+
+ol.singkat{
+    list-style: lower-greek inside;
+}
+
+ul.singkat{
+    list-style: circle inside;
+}
+

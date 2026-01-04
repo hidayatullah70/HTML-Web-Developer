@@ -1,0 +1,38 @@
+body {
+    background-color: #efefef;
+    color: #efefef;
+}
+
+#artikel {
+    background-color: #a0a0a0;
+    padding:20px;
+}
+
+h1 {
+    background-color: rgb(255,0,119);
+    padding: 10px;
+}
+
+/* rgba punya alpha di belakangnya, dgn nilai  0-1 (gradasi), nilai 0 akan hilang warnanya, nilai 1 full warnanya  */
+h2 {
+    background-color: rgba(255,0,119,0.5); 
+    padding: 10px;
+}
+
+/* hsl (hue, saturation, lightness)
+ hue : cara kita melihat warna dari sudut (0-360)
+ saturation : 0% - 100% (semakin belakang semakin berwarna)
+ lightness : 0% hitam, 50% normal, 100% putih
+ */
+p.paragraf1 {
+    padding: 10px;
+    background-color:hsl(150, 50%, 50%);
+}
+
+/* alpha : 0 - 1, 0 akan hilang, 1 semakin jelas */
+p.paragraf2 {
+    padding: 10px;
+    background-color:hsla(150, 50%, 50%,0.5);
+}
+
+

@@ -1,0 +1,37 @@
+*{
+    font-family: Arial;
+}
+
+.dekor{
+    width: fit-content; /* ditengah2*/
+    height: fit-content; /* ditengah2*/
+    border: 5px solid;
+    padding: 20px;
+    padding-right: 50px; /*semua padding kanan 50px*/
+}
+
+.margin-1{
+    margin: 5px;
+}
+
+.margin-2{
+    margin: 10px 20px; /* jika 20px diganti auto maka kiri kanan otomatis di tengah*/
+}
+
+.margin-3{
+    margin: 10px auto 50px; /* kiri kanan otomatis di tengah*/
+}
+
+.margin-4{
+    /* margin: 10px 20px 40px auto; sama dgn di bawah */
+    margin-top: 10px;
+    margin-right: 20px;
+    margin-bottom: 40px;
+    margin-left: auto; /*jadi rata kanan */
+}
+
+/* 
+geser nilai di bagian kanan aja
+margin-right: 20px;
+*/
+

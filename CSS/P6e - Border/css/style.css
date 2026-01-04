@@ -1,0 +1,48 @@
+*{
+    font-family: Arial;
+}
+
+.border-1{
+    border: 2px groove brown; /* 2px ketebalan garis, groove (ada alurnya), klo kosong maka tdk muncul garisnya, warna garis border*/
+    border-bottom-width: 4px;
+}
+
+#atas-solid{ /* satu garis*/
+    border-top-width: 4px;
+    border-top-style: solid;
+}
+
+#kiri-double{ /* dua garis*/
+    border-color: red;
+    border-left-width: 4px;
+    border-left-style: double;
+}
+
+#bawah-dotted{   /*garis titk-titik*/
+    border-color: green;
+    border-bottom-width: 4px;
+    border-bottom-style: dotted;
+}
+
+#kanan-dashed{   /*gris putus-putus*/
+    border-color:blueviolet;
+    border-right-style: dashed;
+}
+
+.border-2{
+    border-color: darkgreen;
+    border-style: solid;
+    border-width: 20px /*seluruhya sama*/
+}
+
+.border-3{
+    border-color: darkblue;
+    border-style: solid;
+    border-width: 20px 5px; /*20 px utk atas-bawah, 5px utk kiri-kanan*/
+}
+
+.border-4{
+    border-color: darkred;
+    border-style: solid;
+    border-width: 5px 10px 15px 20px; /*5px atas, 10px kanan, 15px bawah, 20px kiri*/
+}

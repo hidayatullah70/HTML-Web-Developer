@@ -1,0 +1,50 @@
+h1{
+    font-family: Georgia; /* merubah semua huruf di h1*/
+    font-size:xx-large;
+    font-weight: normal; /* type font, normal/bold*/
+    text-transform: uppercase; /*semua huruf jd besar semua*/
+    text-align: center; /*text ke tengah*/
+    color: brown;
+    text-shadow: 10px 5px 5px black; /*bayangan pada text*/ 
+    word-spacing: 0.5em; /*jarak antar kata*/
+    letter-spacing: 5px; /*jarak antar huruf*/
+}
+
+.credit{
+    font-family: Verdana;
+    font: size 11px;
+    font-weight:bold;
+    font-style: italic;
+    text-decoration:underline; /*text menjadi gari bawah*/
+    text-transform:capitalize; /*huruf awal jd besar semua*/
+    text-align: center;
+    
+}
+
+.tautan{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 150%; /* ukuran semua huruf*/ 
+    text-decoration: none; /*menghilangkan garis bawah pada tautan*/
+    text-transform:lowercase; /*huruf jd kecil semua*/
+}
+
+a.tautan:hover{
+    color:deeppink;  /*hover: saat cursor digerakan jd berubah warna*/
+}
+
+a.tautan:active{
+    color:darkcyan;  /*active: saat cursor diklik warna berubah*/
+}
+
+a.tautan:visited{
+    color:darkgreen; /*jika sdh pernah diklik maka warna berubah jadi hijau (sesuai pilihan)*/
+}
+
+p.intro{
+    font-family:'Segoe UI';
+    font-size: 1.2em; /*em: berapa kali dr huruf standarnya
+    text-align:justify; /* semua jadi rata kiri kanan*/
+}
+
+
+

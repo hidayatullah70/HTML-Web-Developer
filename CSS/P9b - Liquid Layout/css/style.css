@@ -1,0 +1,55 @@
+body{
+    width: 90%;  /*agar liquid width 90% dr layar, margin atas-bawah 0, kiri-kanan auto*/
+    font-family: arial;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.header{
+    text-align: center;
+}
+
+#content{
+    overflow: auto;
+}
+
+#nav, #feature, #footer{
+    background-color: burlywood;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    padding: 10px;
+    text-align: center;
+}
+
+.column1, .column2, .column3{
+    background-color: burlywood;
+    width: 30%; 
+    margin-right: 1.5%;
+    margin-left: 1.5%;
+    padding: 0.6%;
+    float: left;
+
+}
+
+.column1{
+    margin-left: 0px;
+}
+
+.column3{
+    margin-right: 0px;
+}
+
+#content h3{
+    text-align: center;
+}
+
+#feature img{
+    width: 30%; /*agar gambar jg jadi liquid, mengikuti lebar layar*/
+}
+
+li{
+    display: inline;
+}
+
+/* untuk mengatur liquid layout 3 kolom diatas agak sulit, ada cara yg mudah yaitu dgn Drid Layout di materi selanjutnya.. see u */
+

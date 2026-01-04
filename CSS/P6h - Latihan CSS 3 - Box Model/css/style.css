@@ -1,0 +1,113 @@
+/* pada Div ada box di dalam box (bisa beberapa box) */
+.box1{
+    height: 100px;
+    width: 300px;
+    background-color: #bbbbaa;
+}
+
+.box1 p{
+    height: 75%;
+    width: 75%;
+    background-color: #0088dd;
+}
+.box2{
+    height: 200px;
+    width: 400px;
+    background-color: aqua;
+}
+
+.box2 h2{
+    width: 25%;
+    background-color: bisque;
+}
+
+.box2 p{
+    width: 50%;
+    background-color: coral;
+}
+
+/* ukuran minimum dan maksimum dari box */
+td{
+    background-color: cadetblue;
+}
+
+td.deskripsi{
+    min-width: 450px; /**bisa digeser persempit sampai batas 450px*/
+    max-width: 700px; /**bisa digeser perlebar sampai batas 450px*/
+    background-color: orange;
+}
+
+/* overflow */
+
+h2,h3{
+    font-family: Arial;
+    color: dodgerblue;
+}
+
+p.satu{
+    height: 100px;
+    width: 200px;
+    overflow: hidden; /*hidden -> baris kepotong akan hilang*/
+}
+
+p.dua{
+    height: 100px;
+    width: 200px;
+    overflow: scroll; /*scroll -> ada tanda scroll dikanan box*/
+}
+
+/* border, padding, margin */
+div.box4{
+    width: fit-content;
+    height: fit-content;
+    background-color: gainsboro;
+    font-size: 30px;
+
+    /* margin */
+    margin-top: 100px;
+    margin-left: 100px;
+    margin-bottom: 100px;
+
+    /* padding */
+    padding-top: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+
+    /* border */
+    border: 4px solid black;
+
+}
+
+p.hello b{
+    font-family: Arial;
+    font-weight: bold;
+    background-color: black;
+    color: white;
+    border: 4px solid blueviolet;
+}
+
+p.hello{
+    background-color: coral;
+    width: fit-content;
+
+    /* padding */
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-right: 20px;
+    padding-left: 20px;
+
+    /* margin */
+    margin-top: 0px;
+    margin-bottom: 0px;
+
+    /* border */
+    border:4px solid green;
+
+}
+
+
+
+
+
+

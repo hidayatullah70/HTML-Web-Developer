@@ -1,0 +1,21 @@
+body{
+    font-family: arial;
+
+}
+
+.header{
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    background-color: coral;
+    /* agar tdk overlap, maka ada Z-index */
+    /* jika kita mau taro header diatas container, z-ndex nya header hrs lbh besar drpd z-index nya container  */
+    z-index:3;
+}
+
+.container{
+    position: relative;
+    top: 100px;
+    z-index: 2;
+}

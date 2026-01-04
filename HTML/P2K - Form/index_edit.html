@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Form</title>
+</head>
+<body>
+
+<form action="#" method="post" enctype="multipart/form-data">
+
+    Nama Depan :
+    <input type="text" name="nama_depan"><br><br>
+
+    Nama Belakang :
+    <input type="text" name="nama_belakang"><br><br>
+
+    Password :
+    <input type="password" name="password"><br><br>
+
+    <!-- Radio button -->
+    <h4>WNI (Radio Button)</h4>
+    <input type="radio" id="wni_ya" name="wni" value="ya">
+    <label for="wni_ya">Ya</label><br>
+
+    <input type="radio" id="wni_tidak" name="wni" value="tidak">
+    <label for="wni_tidak">Tidak</label><br>
+
+    <!-- Checkbox -->
+    <h4>Musik Favorit (Checkbox)</h4>
+    <input type="checkbox" id="dangdut" name="musik[]" value="dangdut">
+    <label for="dangdut">Dangdut</label><br>
+
+    <input type="checkbox" id="jazz" name="musik[]" value="jazz">
+    <label for="jazz">Jazz</label><br>
+
+    <input type="checkbox" id="pop" name="musik[]" value="pop">
+    <label for="pop">Pop</label><br>
+
+    <!-- Dropdown -->
+    <h4>Pekerjaan</h4>
+    <select name="pekerjaan">
+        <option value="">-- Pilih Pekerjaan --</option>
+        <option value="mahasiswa">Mahasiswa</option>
+        <option value="wirausaha">Wirausaha</option>
+        <option value="karyawan">Karyawan</option>
+    </select><br><br>
+
+    <!-- Upload -->
+    <h4>Upload Foto</h4>
+    <input type="file" name="foto"><br><br>
+
+    <input type="submit" value="Submit">
+
+</form>
+
+</body>
+</html>

@@ -1,0 +1,10 @@
+p{
+    background-color: aqua;
+}
+
+.posisi-absolute{
+    position: absolute; /*posisi ke paling bawah, sebelum diseting top,lef,righ,bottom*/
+    top: 200px;
+    left: 50px;
+    background-color: coral;
+}

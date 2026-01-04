@@ -1,0 +1,13 @@
+body {
+    font-family: Arial;
+    color:darkslategray;
+    padding: 10px; /* batas kiri, kanan, atas, bawah seluruhnya dlm 1 body*/
+}
+
+.intro{
+    border:1px solid #665544;
+    background-color: #efefef; 
+    padding:inherit; /* yg dipadding hanya yg class intro*/
+}
+
+/* jadi Body ini (parent) orang tua dari Div (child) */

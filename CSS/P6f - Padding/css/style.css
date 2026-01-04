@@ -1,0 +1,44 @@
+*{
+    font-family: Verdana;
+}
+
+h1{
+    width: 150px;
+    height: 50px;
+    text-align: center;
+}
+.border{
+    border: 2px solid;
+}
+
+.padding-1{
+    background-color: cyan;
+    padding: 40px;
+}
+
+.padding-2{
+    background-color: burlywood;
+    /*     atas-bawah  kiri-kanan*/
+    padding: 20px 50px;
+}
+
+.padding-3{
+    background-color: aquamarine;
+    /*       atas kiri-kanan bawah*/
+    padding: 5px 20px 50px;
+}
+
+.padding-4{
+    background-color: cadetblue;
+    /*       atas kanan bawah kiri*/
+    padding: 5px 10px 20px 50px;
+}
+
+/*  padding-block 
+    padding-inline
+*/
+
+
+
+
+

@@ -1,0 +1,39 @@
+/* color */
+
+/* foreground color - utk teks yg paling depan*/
+
+/* color name */
+
+h1 {
+    color:darkcyan
+}
+
+/* hex code */
+
+h2 {
+    color:#cf2d71
+}
+
+/* rgb value */
+p {
+    color:rgb(8, 46, 7)
+}
+
+/* background color */
+
+body{
+    background-color: #c4b8b8;
+}
+
+h1 {
+    background-color: darkkhaki;
+}
+
+h2 {
+    background-color: beige;
+}
+
+p {
+    background-color: rgb(104, 228, 236);
+
+}

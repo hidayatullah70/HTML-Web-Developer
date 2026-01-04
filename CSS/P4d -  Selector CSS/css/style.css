@@ -1,0 +1,55 @@
+/* universal selector */ 
+/* selector yg akan mengaplikasikan ke semua selector pakai tanda "*" */
+*{
+    font-family: Arial;
+}
+
+/* type selector */
+/* memilih langsung berdasarkan tag nya */
+h1{
+    color:chocolate; 
+}
+h2{
+    color:darkblue;
+}
+
+/* class selector */
+/* memilih yang ada class nya, pakai tanda titik(.) */
+li.sarapan{
+    color:darkgoldenrod;
+}
+
+/* id selector, pakai tanda hastag (#) */
+#maksi{
+    color:teal;
+}
+
+/* child selector */
+/* pakai tanda >, artinya b anak dari p atau b anak dari li*/
+p>b{
+    color:darkorange;
+}
+li>b{
+    color:darkslateblue;
+}
+
+/* decendant selector */
+/*apapun ada b, di dlm p dlm posisinya anak lsg / cucu akan dipilih lsg */
+p b{
+    color:darkorange;
+}
+
+/* adjacent sibling selector */
+/* kita akan cari dia yang posisi adalah setelah sesuatu */
+/* contoh <h2> setelah paragraph <p> */
+
+p+h2{
+    color:deeppink;
+}
+
+/* general sibling selector */
+/* dia akan memilih seluruh komponen setelah sesuatu komponen  */
+h2~p{
+    font-family: Times New Roman;   
+}
+
